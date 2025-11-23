@@ -1,0 +1,12 @@
+python -m offline.train_offline_agent \
+--seed=89 \
+--algo=bc \
+--env_name=maze \
+--dataset=/home/data/data_expert_200_seeds_20_traj/ \
+--lr=1e-5 \
+--batch_size=256 \
+--epochs=150 \
+--hidden_size=1024 \
+--agent_model=pporesnetbase \
+--save_path=./offline/checkpoints \
+--resume=False \
